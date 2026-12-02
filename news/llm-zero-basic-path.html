@@ -548,7 +548,7 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
         <svg viewBox="0 0 24 24" class="icon icon-sun"><use href="#i-sun"/></svg>
         <svg viewBox="0 0 24 24" class="icon icon-moon"><use href="#i-moon"/></svg>
       </button>
-      <a class="btn btn-primary one-line" href="../index.html#subscribe" style="min-height:40px;padding:0 18px;font-size:14px">免费试学</a>
+      <a class="btn btn-primary one-line" href="../index.html#subscribe" style="min-height:40px;padding:0 18px;font-size:14px"><span class="zh">免费试学</span><span class="en">Free Trial</span></a>
       <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false">
         <svg viewBox="0 0 24 24" class="icon icon-menu"><use href="#i-menu"/></svg>
         <svg viewBox="0 0 24 24" class="icon icon-x"><use href="#i-x"/></svg>
@@ -561,7 +561,7 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
   <div class="hero-bg" aria-hidden="true"><img src="../assets/img/course-llm.jpg" alt="" loading="eager"></div>
   <div class="hero-orbs" aria-hidden="true"><i class="orb orb-1"></i><i class="orb orb-2"></i><i class="orb orb-3"></i></div>
   <div class="wrap">
-    <div class="crumb"><a href="../index.html">首页</a> / <a href="../news.html">新闻资讯</a> / 学习指南</div>
+    <div class="crumb"><a href="../index.html"><span class="zh">首页</span><span class="en">Home</span></a> / <a href="../news.html"><span class="zh">新闻资讯</span><span class="en">News</span></a> <span class="zh">/ 学习指南</span><span class="en">/ study guide</span></div>
     <h1><span class="zh">零基础学AI大模型开发要多久？学习路径与能力要求</span><span class="en">How Long to Learn LLM Development from Scratch? Path and Skill Requirements</span></h1>
     <div class="meta"><span>2026-11-19</span><i></i><span class="zh">学习指南</span><span class="en">Learning Guide</span></div>
   </div>
@@ -569,32 +569,32 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
 <section class="post"><div class="wrap"><article class="post-card"><div class="art-body">
 
 <p class="lead"><span class="zh">“零基础能不能学大模型”是咨询中出现频率很高的问题。答案取决于你愿意投入多少有效练习时间，以及学习路径是否绕开了不必要的弯路。</span><span class="en">A learning path and skill checklist for beginners entering LLM development.</span></p>
-<h2>先弄清岗位在做什么</h2>
-<p>大模型应用开发并不是从零训练一个模型。多数岗位在做的事是：把模型接入业务流程，设计提示词与调用链，接入企业知识库，处理多轮对话与工具调用，再对效果做评估和迭代。理解这一点，学习重点就不会跑偏。</p>
-<h2>阶段一：Python与API调用</h2>
-<p>先掌握Python基础语法、函数与文件处理，再练习调用模型API。这个阶段的目标是能写出一个可运行的小程序：输入问题，得到结构化回答，并处理异常情况。不要急着上框架，先把请求、返回和错误码看明白。</p>
-<h2>阶段二：Prompt设计与LangChain</h2>
-<p>Prompt决定输出质量的上限。要练习角色设定、示例引导、输出格式约束和链式调用。LangChain等框架的价值在于把模型、记忆、工具串起来，但框架本身也需要建立在理解调用过程的基础上。</p>
-<figure class="art-fig"><img src="../assets/img/course-llm.jpg" alt="AI大模型开发实训课堂"><figcaption>AI大模型开发实训课堂</figcaption></figure>
-<h2>阶段三：RAG与Agent</h2>
-<p>企业应用绕不开私有知识。RAG涉及文档切分、向量化、检索与重排序，难点往往在“检索是否准确”而不是模型本身。Agent则要把任务拆成多步，让模型学会调用工具。做两个小项目，比只看教程更容易建立直觉。</p>
-<h2>阶段四：微调与部署</h2>
-<p>当提示词和检索都解决不了问题时，才需要考虑微调。这个阶段要了解数据准备、训练成本与效果评估，避免为了“看起来高级”而盲目投入。部署则关注接口稳定性、响应时间与调用成本。</p>
-<h2>需要多久，取决于练习密度</h2>
-<p>以全日制节奏推进，70余天可以覆盖从基础到项目交付的完整流程；如果每天只有两小时，周期自然更长。关键不是“学了多少小时”，而是是否完成过可展示的项目。</p>
-<div class="callout"><p>作品集建议包含：一个RAG问答系统、一个带工具调用的Agent、一份效果评估说明。能讲清取舍的项目，比堆砌技术的项目更有说服力。</p></div>
-<h2>常见问题</h2>
-<div class="qa"><b>需要买显卡吗？</b><p>学习阶段使用云端资源即可，多数练习不需要本地显卡。把预算优先放在项目实践与接口调用上更实际。</p></div>
-<div class="qa"><b>非计算机专业可以学吗？</b><p>可以，但需要补齐Python与API基础。入学前的评估环节能帮助判断起点，避免一开始就跟不上节奏。</p></div>
-<h2>小结</h2>
-<p>大模型开发是工程与业务结合的方向。想看具体阶段安排，可查看<a href="../course-llm.html">AI大模型开发就业实训营</a>。</p>
+<h2><span class="zh">先弄清岗位在做什么</span><span class="en">First find out what the job is doing</span></h2>
+<p><span class="zh">大模型应用开发并不是从零训练一个模型。多数岗位在做的事是：把模型接入业务流程，设计提示词与调用链，接入企业知识库，处理多轮对话与工具调用，再对效果做评估和迭代。理解这一点，学习重点就不会跑偏。</span><span class="en">Large model application development is not about training a model from scratch.</span></p>
+<h2><span class="zh">阶段一：Python与API调用</span><span class="en">Phase 1: Python and API calls</span></h2>
+<p><span class="zh">先掌握Python基础语法、函数与文件处理，再练习调用模型API。这个阶段的目标是能写出一个可运行的小程序：输入问题，得到结构化回答，并处理异常情况。不要急着上框架，先把请求、返回和错误码看明白。</span><span class="en">First master the basic syntax, functions and file processing of Python, and then practice calling the model API.</span></p>
+<h2><span class="zh">阶段二：Prompt设计与LangChain</span><span class="en">Phase 2: Prompt design and LangChain</span></h2>
+<p><span class="zh">Prompt决定输出质量的上限。要练习角色设定、示例引导、输出格式约束和链式调用。LangChain等框架的价值在于把模型、记忆、工具串起来，但框架本身也需要建立在理解调用过程的基础上。</span><span class="en">Prompt determines the upper limit of output quality.</span></p>
+<figure class="art-fig"><img src="../assets/img/course-llm.jpg" alt="AI大模型开发实训课堂"><figcaption><span class="zh">AI大模型开发实训课堂</span><span class="en">AI large model development training class</span></figcaption></figure>
+<h2><span class="zh">阶段三：RAG与Agent</span><span class="en">Stage 3: RAG and Agent</span></h2>
+<p><span class="zh">企业应用绕不开私有知识。RAG涉及文档切分、向量化、检索与重排序，难点往往在“检索是否准确”而不是模型本身。Agent则要把任务拆成多步，让模型学会调用工具。做两个小项目，比只看教程更容易建立直觉。</span><span class="en">Enterprise applications cannot bypass private knowledge.</span></p>
+<h2><span class="zh">阶段四：微调与部署</span><span class="en">Phase 4: Fine-tuning and Deployment</span></h2>
+<p><span class="zh">当提示词和检索都解决不了问题时，才需要考虑微调。这个阶段要了解数据准备、训练成本与效果评估，避免为了“看起来高级”而盲目投入。部署则关注接口稳定性、响应时间与调用成本。</span><span class="en">Only when prompt words and retrieval cannot solve the problem, fine-tuning needs to be considered.</span></p>
+<h2><span class="zh">需要多久，取决于练习密度</span><span class="en">How long it takes depends on the intensity of practice</span></h2>
+<p><span class="zh">以全日制节奏推进，70余天可以覆盖从基础到项目交付的完整流程；如果每天只有两小时，周期自然更长。关键不是“学了多少小时”，而是是否完成过可展示的项目。</span><span class="en">At a full-time pace, more than 70 days can cover the complete process from foundation to project delivery; if there are only two hours a day, the cycle will naturally be longer.</span></p>
+<div class="callout"><p><span class="zh">作品集建议包含：一个RAG问答系统、一个带工具调用的Agent、一份效果评估说明。能讲清取舍的项目，比堆砌技术的项目更有说服力。</span><span class="en">The portfolio is recommended to include: a RAG question and answer system, an Agent with tool calls, and an effect evaluation description.</span></p></div>
+<h2><span class="zh">常见问题</span><span class="en">FAQ</span></h2>
+<div class="qa"><b><span class="zh">需要买显卡吗？</span><span class="en">Do I need to buy a graphics card?</span></b><p><span class="zh">学习阶段使用云端资源即可，多数练习不需要本地显卡。把预算优先放在项目实践与接口调用上更实际。</span><span class="en">You can use cloud resources during the learning phase, and most exercises do not require a local graphics card.</span></p></div>
+<div class="qa"><b><span class="zh">非计算机专业可以学吗？</span><span class="en">Can non-computer majors study it?</span></b><p><span class="zh">可以，但需要补齐Python与API基础。入学前的评估环节能帮助判断起点，避免一开始就跟不上节奏。</span><span class="en">Yes, but you need to complete the basics of Python and API.</span></p></div>
+<h2><span class="zh">小结</span><span class="en">summary</span></h2>
+<p><span class="zh">大模型开发是工程与业务结合的方向。想看具体阶段安排，可查看</span><span class="en">Large model development is the direction of combining engineering and business.</span><a href="../course-llm.html"><span class="zh">AI大模型开发就业实训营</span><span class="en">AI large model development employment training camp</span></a>。</p>
 
 </div>
 <div class="post-nav">
-  <a href="../news.html"><small>返回列表</small><b>查看全部资讯</b></a>
-  <a href="aigc-job-directions.html"><small>下一篇</small><b>AIGC就业方向全景：商业视觉、短视频与内容生产岗位</b></a>
+  <a href="../news.html"><small><span class="zh">返回列表</span><span class="en">Return to list</span></small><b><span class="zh">查看全部资讯</span><span class="en">View all information</span></b></a>
+  <a href="aigc-job-directions.html"><small><span class="zh">下一篇</span><span class="en">Next article</span></small><b><span class="zh">AIGC就业方向全景：商业视觉、短视频与内容生产岗位</span><span class="en">AIGC employment direction panorama: commercial vision, short video and content production positions</span></b></a>
 </div>
-<a class="back-list" href="../news.html">← 返回新闻资讯</a>
+<a class="back-list" href="../news.html"><span class="zh">← 返回新闻资讯</span><span class="en">← Return to news information</span></a>
 </article></div></section>
 </main>
 <footer>
@@ -602,48 +602,48 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
     <div class="foot-grid">
       <div class="foot-col foot-brand">
         <img src="../assets/img/logo-dark.png" alt="才猎天下 LOGO" id="footLogo">
-        <p>深圳才猎天下人力资源服务有限公司，2008 年创立于深圳，专注高端人才猎聘与大学生人才实训就业基地，让天下没有难猎的人才。</p>
+        <p><span class="zh">深圳才猎天下人力资源服务有限公司，2008 年创立于深圳，专注高端人才猎聘与大学生人才实训就业基地，让天下没有难猎的人才。</span><span class="en">Shenzhen CaiLie TianXia Human Resources Service Co., Ltd. was founded in Shenzhen in 2008. It focuses on high-end talent recruitment and college student talent training and employment base, so that there are no hard-to-hunt talents in the world.</span></p>
       </div>
       <div class="foot-col">
-        <h4>实训营</h4>
-        <a href="../course-data.html">AI 大数据工程师</a>
-        <a href="../course-aigc.html">AIGC 全链路</a>
-        <a href="../course-llm.html">AI 大模型开发</a>
-        <a href="../course-comic.html">AI 漫剧大师班</a>
+        <h4><span class="zh">实训营</span><span class="en">Bootcamp</span></h4>
+        <a href="../course-data.html"><span class="zh">AI 大数据工程师</span><span class="en">AI Big Data Engineer</span></a>
+        <a href="../course-aigc.html"><span class="zh">AIGC 全链路</span><span class="en">AIGC Full Workflow</span></a>
+        <a href="../course-llm.html"><span class="zh">AI 大模型开发</span><span class="en">AI LLM Development</span></a>
+        <a href="../course-comic.html"><span class="zh">AI 漫剧大师班</span><span class="en">AI Comic Masterclass</span></a>
       </div>
       <div class="foot-col">
-        <h4>关于</h4>
-        <a href="../about.html">公司介绍</a>
-        <a href="../about.html#campus">实训基地</a>
-        <a href="../about.html#assure">四保服务</a>
-        <a href="../news.html">新闻资讯</a>
-        <a href="../index.html#faq">常见问题</a>
-        <a href="../sitemap.html">网站地图</a>
+        <h4><span class="zh">关于</span><span class="en">about</span></h4>
+        <a href="../about.html"><span class="zh">公司介绍</span><span class="en">Company introduction</span></a>
+        <a href="../about.html#campus"><span class="zh">实训基地</span><span class="en">Training base</span></a>
+        <a href="../about.html#assure"><span class="zh">四保服务</span><span class="en">Four Guarantees</span></a>
+        <a href="../news.html"><span class="zh">新闻资讯</span><span class="en">News</span></a>
+        <a href="../index.html#faq"><span class="zh">常见问题</span><span class="en">FAQ</span></a>
+        <a href="../sitemap.html"><span class="zh">网站地图</span><span class="en">Sitemap</span></a>
       </div>
       <div class="foot-col">
-        <h4>扫码咨询</h4>
+        <h4><span class="zh">扫码咨询</span><span class="en">Scan QR code for consultation</span></h4>
         <div class="qr-card"><img src="../assets/img/qr-contact.png" alt="才猎天下咨询二维码" width="120" height="120"></div>
-        <p class="qr-tip" style="margin-top:10px">微信扫码 · 添加李校长咨询</p>
+        <p class="qr-tip" style="margin-top:10px"><span class="zh">微信扫码 · 添加李校长咨询</span><span class="en">Scan the QR code on WeChat to add Principal Li for consultation</span></p>
         <a class="contact-line" href="tel:13926559077" style="margin-top:8px;font-size:14px"><svg viewBox="0 0 24 24" class="icon"><use href="#i-phone"/></svg>139 2655 9077</a>
       </div>
     </div>
     <div class="friend-links">
-      <span class="fl-label">友情链接：</span>
-      <a href="https://www.gdiis.com.cn/" target="_blank" rel="noopener">创享互联</a>
-      <a href="https://www.gdcye.com/" target="_blank" rel="noopener">云邦美站</a>
-      <a href="https://mp.uccu.com.cn/" target="_blank" rel="noopener">小程序商城</a>
-      <a href="http://www.hzie.com.cn/" target="_blank" rel="noopener">惠州市工程师学会</a>
-      <a href="https://www.zyyous.com/" target="_blank" rel="noopener">广东省湖南攸县商会</a>
-      <a href="https://www.gosite.com.cn/" target="_blank" rel="noopener">AI建站-跨境极站</a>
-      <a href="https://www.guancu.com/" target="_blank" rel="noopener">莞促集团</a>
-      <a href="https://www.ichangping.cn/" target="_blank" rel="noopener">东莞市常平个体私营企业协会</a>
+      <span class="fl-label"><span class="zh">友情链接：</span><span class="en">Friendly links:</span></span>
+      <a href="https://www.gdiis.com.cn/" target="_blank" rel="noopener"><span class="zh">创享互联</span><span class="en">Chuangxiang Internet</span></a>
+      <a href="https://www.gdcye.com/" target="_blank" rel="noopener"><span class="zh">云邦美站</span><span class="en">Yunbangmei Station</span></a>
+      <a href="https://mp.uccu.com.cn/" target="_blank" rel="noopener"><span class="zh">小程序商城</span><span class="en">Mini Program Mall</span></a>
+      <a href="http://www.hzie.com.cn/" target="_blank" rel="noopener"><span class="zh">惠州市工程师学会</span><span class="en">Huizhou Society of Engineers</span></a>
+      <a href="https://www.zyyous.com/" target="_blank" rel="noopener"><span class="zh">广东省湖南攸县商会</span><span class="en">Guangdong Province Hunan You County Chamber of Commerce</span></a>
+      <a href="https://www.gosite.com.cn/" target="_blank" rel="noopener"><span class="zh">AI建站-跨境极站</span><span class="en">AI website building-cross-border extreme website</span></a>
+      <a href="https://www.guancu.com/" target="_blank" rel="noopener"><span class="zh">莞促集团</span><span class="en">Wandu Group</span></a>
+      <a href="https://www.ichangping.cn/" target="_blank" rel="noopener"><span class="zh">东莞市常平个体私营企业协会</span><span class="en">Dongguan Changping Individual and Private Enterprise Association</span></a>
     </div>
     <div class="footer-tech">
-      <span>网站技术服务支持：</span>
-      <a href="http://www.gdiis.com/" target="_blank" rel="noopener">GDIIS · 创享互联</a>
+      <span><span class="zh">网站技术服务支持：</span><span class="en">Website technical service support:</span></span>
+      <a href="http://www.gdiis.com/" target="_blank" rel="noopener"><span class="zh">GDIIS · 创享互联</span><span class="en">GDIIS · Chuangxiang Internet</span></a>
     </div>
     <div class="footer-bottom">
-      © 2026 深圳才猎天下大数据 · AI 大数据基地　版权所有　|　总部：深圳 · 分部：广州 / 北京 / 珠海 / 杭州
+      <span class="zh">© 2026 深圳才猎天下大数据 · AI 大数据基地　版权所有　|　总部：深圳 · 分部：广州 / 北京 / 珠海 / 杭州</span><span class="en">© 2026 Shenzhen CaiLie TianXia Big Data · AI Big Data Base All Rights Reserved | Headquarters: Shenzhen · Branch: Guangzhou / Beijing / Zhuhai / Hangzhou</span>
     </div>
   </div>
 </footer>
