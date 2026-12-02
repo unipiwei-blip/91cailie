@@ -562,12 +562,12 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
 </section>
 <section class="news-section"><div class="wrap">
   <div class="cat-bar" id="catBar">
-        <a href="news.html" data-cat="all" class="active"><span class="zh">全部</span><span class="en">All</span>
-        <a href="news.html?cat=学习指南" data-cat="学习指南" class=""><span class="zh">学习指南</span><span class="en">Learning Guide</span>
-        <a href="news.html?cat=行业洞察" data-cat="行业洞察" class=""><span class="zh">行业洞察</span><span class="en">Industry Insights</span>
-        <a href="news.html?cat=就业服务" data-cat="就业服务" class=""><span class="zh">就业服务</span><span class="en">Employment Services</span>
-        <a href="news.html?cat=品牌视角" data-cat="品牌视角" class=""><span class="zh">品牌视角</span><span class="en">Brand Perspective</span>
-        <a href="news.html?cat=数据观察" data-cat="数据观察" class=""><span class="zh">数据观察</span><span class="en">Data Watch</span>
+        <a href="news.html" data-cat="all" class="active"><span class="zh">全部</span><span class="en">All</span></a>
+        <a href="news.html?cat=学习指南" data-cat="学习指南" class=""><span class="zh">学习指南</span><span class="en">Learning Guide</span></a>
+        <a href="news.html?cat=行业洞察" data-cat="行业洞察" class=""><span class="zh">行业洞察</span><span class="en">Industry Insights</span></a>
+        <a href="news.html?cat=就业服务" data-cat="就业服务" class=""><span class="zh">就业服务</span><span class="en">Employment Services</span></a>
+        <a href="news.html?cat=品牌视角" data-cat="品牌视角" class=""><span class="zh">品牌视角</span><span class="en">Brand Perspective</span></a>
+        <a href="news.html?cat=数据观察" data-cat="数据观察" class=""><span class="zh">数据观察</span><span class="en">Data Watch</span></a>
   </div>
   <div class="news-list" id="newsList">
       <a class="news-item" href="news/ai-comic-industry-talent.html" data-cat="行业洞察" data-pin="0">
@@ -916,7 +916,7 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
 (function(){
   var items=Array.prototype.slice.call(document.querySelectorAll('.news-item'));
   var catLinks=Array.prototype.slice.call(document.querySelectorAll('.cat-bar a'));
-  var PAGE_SIZE=4;
+  var PAGE_SIZE=9;
   function params(){return new URLSearchParams(location.search)}
   function render(){
     var p=params(),cat=p.get('cat')||'all',page=Math.max(1,parseInt(p.get('page')||'1',10)||1);
@@ -924,11 +924,11 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
     var list=items.filter(function(el){return cat==='all'||el.dataset.cat===cat});
     var pinned=list.filter(function(el){return el.dataset.pin==='1'});
     var rest=list.filter(function(el){return el.dataset.pin!=='1'});
-    var pages=Math.max(1,Math.ceil(rest.length/PAGE_SIZE));
+    var ordered=pinned.concat(rest);
+    var pages=Math.max(1,Math.ceil(ordered.length/PAGE_SIZE));
     if(page>pages)page=pages;
     items.forEach(function(el){el.style.display='none'});
-    pinned.forEach(function(el){el.style.display=''});
-    rest.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).forEach(function(el){el.style.display=''});
+    ordered.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).forEach(function(el){el.style.display=''});
     var pager=document.getElementById('pager');
     if(pages<=1){pager.innerHTML='';return}
     function link(label,n,cls,dis){

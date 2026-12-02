@@ -413,6 +413,15 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
   /* 手机端导航精简：隐藏顶栏按钮，防止溢出 */
   .nav-actions .btn{display:none}
 }
+  /* 首页新闻简列 */
+  .news-lines{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:2px}
+  .news-line{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 20px;
+    border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:15px;
+    border-radius:10px;transition:background .18s ease}
+  .news-line:hover{background:var(--surface-hover)}
+  .nl-title{flex:1;text-align:left;line-height:1.5}
+  .nl-date{font-family:var(--font-mono);font-size:12.5px;color:var(--muted-2);white-space:nowrap;flex:none}
+  @media(max-width:640px){.news-line{flex-direction:column;align-items:flex-start;gap:6px;padding:14px 8px}}
 /*CORE_CSS_END*/
 
   /* ===== 中英切换 + 核心业务下拉 ===== */
@@ -541,7 +550,22 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
   </section>
 
   <!-- 课程体系 -->
-  <section class="section" id="courses">
+  
+  <!-- 高端猎头业务 -->
+  <section class="section" id="biz-headhunter"><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="zh">核心业务</span><span class="en">Core Business</span></span>
+      <h2><span class="zh">高端猎头</span><span class="en">Executive Search</span></h2>
+      <p><span class="zh">让天下没有难猎的人才，帮企业寻访高端优秀人才，也帮人才匹配核心高端职位。</span><span class="en">Making executive search effortless—connecting enterprises with senior talent and talent with core senior roles.</span></p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-building"/></svg></div><h3><span class="zh">企业高端人才寻访</span><span class="en">Executive Search for Enterprises</span></h3><p><span class="zh">围绕真实岗位需求，定向寻访中高端技术与管理人才，覆盖地产、制造、新能源与跨境供应链。</span><span class="en">Targeted search for senior technical and management talent across real estate, manufacturing, new energy and cross-border supply chain.</span></p></div>
+      <div class="feat reveal" style="--d:80ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-users"/></svg></div><h3><span class="zh">人才核心职位匹配</span><span class="en">Core Role Matching for Talent</span></h3><p><span class="zh">依托高端人才库与行业资源，为职业经理人提供一对一辅导，匹配核心高端职位。</span><span class="en">One-to-one career coaching backed by an elite talent database, matching managers to core senior roles.</span></p></div>
+      <div class="feat reveal" style="--d:160ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-shield"/></svg></div><h3><span class="zh">标准流程化服务</span><span class="en">Standardised Process</span></h3><p><span class="zh">专业团队与多年经验沉淀，以标准流程保障寻访质量与长期客户信任。</span><span class="en">A professional team and years of experience behind a standardised, reliable search process.</span></p></div>
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="btn btn-ghost" href="business-headhunter.html"><span class="zh">了解高端猎头</span><span class="en">Explore Executive Search</span> <svg viewBox="0 0 24 24" class="icon"><use href="#i-arrow"/></svg></a></p>
+  </div></section>
+<section class="section" id="courses">
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="eyebrow"><span class="zh">实训营矩阵</span><span class="en">Bootcamp matrix</span></span>
@@ -601,42 +625,38 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
     </div>
   </section>
 
-  <!-- 为什么选择 -->
-  <section class="section" id="why">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow"><span class="zh">核心优势</span><span class="en">Core advantages</span></span>
-        <h2><span class="zh">为什么选择才猎天下</span><span class="en">Why choose Cai Lie Tianxia</span></h2>
-        <p><span class="zh">猎头出身、企业需求先行，把就业保障写进合同，而不是写进口号。</span><span class="en">Coming from a headhunting background, the company's needs come first, and employment security is written into the contract instead of writing the slogan.</span></p>
-      </div>
-      <div class="feat-grid">
-        <div class="feat reveal"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-shield"/></svg></div><h3><span class="zh">四保服务写进合同</span><span class="en">Four guarantees services are written into the contract</span></h3><p><span class="zh">保学会、保就业、保底薪、保二年服务，全部条款具备法律效力。</span><span class="en">Guaranteed study, guaranteed employment, guaranteed basic salary, guaranteed two years of service, all terms have legal effect.</span></p></div>
-        <div class="feat reveal" style="--d:70ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-target"/></svg></div><h3><span class="zh">先有岗位后招生</span><span class="en">Recruit students after job openings are available</span></h3><p><span class="zh">企业先确定用人需求再定向实训，入学即锁定真实岗位缺口。</span><span class="en">The company first determines the employment needs and then provides targeted training, and the real job vacancies are identified upon enrollment.</span></p></div>
-        <div class="feat reveal" style="--d:140ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-brief"/></svg></div><h3><span class="zh">头部企业内推通道</span><span class="en">Internal promotion channel of leading enterprises</span></h3><p><span class="zh">阿里、字节、小米、大疆、平安等上千余家企业长期人才合作。</span><span class="en">Long-term talent cooperation with more than a thousand companies such as Alibaba, Byte, Xiaomi, DJI, and Ping An.</span></p></div>
-        <div class="feat reveal" style="--d:60ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-clock"/></svg></div><h3><span class="zh">全封闭高强度集训</span><span class="en">Fully enclosed high-intensity training</span></h3><p><span class="zh">上午理论、下午实操、晚上复盘，三天一测试、六天一考试。</span><span class="en">Theory in the morning, practical exercises in the afternoon, review in the evening, one test every three days, and one exam every six days.</span></p></div>
-        <div class="feat reveal" style="--d:130ms"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-layers"/></svg></div><h3><span class="zh">真实商业项目实战</span><span class="en">Real business project practice</span></h3><p><span class="zh">银行报表、电商数仓、监管报送等项目完整交付，拒绝包装简历。</span><span class="en">Bank statements, e-commerce warehouses, regulatory submissions and other projects are delivered in full, and resumes are refused to be packaged.</span></p></div>
-        <div class="feat reveal" style="--d:200ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-users"/></svg></div><h3><span class="zh">专属助教一对一</span><span class="en">Dedicated one-to-one teaching assistant</span></h3><p><span class="zh">全程就业跟踪指导，简历定制、模拟面试、岗位无缝对接。</span><span class="en">Full employment tracking guidance, resume customization, mock interviews, and seamless job matching.</span></p></div>
-        <div class="feat reveal" style="--d:90ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-zap"/></svg></div><h3><span class="zh">二年免费复训答疑</span><span class="en">Two years of free refresher training Q&amp;A</span></h3><p><span class="zh">毕业两年内不限次免费复训、技术答疑与再就业推荐。</span><span class="en">Unlimited free retraining, technical Q&amp;A and re-employment recommendations within two years of graduation.</span></p></div>
-        <div class="feat reveal" style="--d:160ms"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-award"/></svg></div><h3><span class="zh">政府认可补贴支持</span><span class="en">Government recognized subsidy support</span></h3><p><span class="zh">深圳人社局认可，申请国家职业技能技术培训补贴政策。</span><span class="en">Approved by the Shenzhen Human Resources and Social Security Bureau and applied for the national vocational skills and technical training subsidy policy.</span></p></div>
-        <div class="feat reveal" style="--d:230ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-building"/></svg></div><h3><span class="zh">全国基地就近入学</span><span class="en">Enrollment at the nearest base nationwide</span></h3><p><span class="zh">深圳总部，广州、北京、珠海、杭州就业基地分部覆盖全国。</span><span class="en">Shenzhen headquarters and employment base branches in Guangzhou, Beijing, Zhuhai and Hangzhou cover the whole country.</span></p></div>
-      </div>
+  <!-- 企业数字化升级业务 -->
+  <section class="section" id="biz-digital"><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="zh">核心业务</span><span class="en">Core Business</span></span>
+      <h2><span class="zh">企业数字化升级</span><span class="en">Enterprise Digital Upgrade</span></h2>
+      <p><span class="zh">打造 GEO 友好型社交官网与中英双语全球站，让 AI 识别你的官网、了解你的公司与业务。</span><span class="en">GEO-friendly social sites and bilingual global sites that help AI recognise your company and business.</span></p>
     </div>
-  </section>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-rocket"/></svg></div><h3><span class="zh">快上线 · 当天交付</span><span class="en">Fast Launch · Same Day</span></h3><p><span class="zh">极站尊享版社交官网，静态架构快速上线，多端自适应与全年代运营。</span><span class="en">GoSite Premium social website with fast static deployment, responsive layout and managed service.</span></p></div>
+      <div class="feat reveal" style="--d:80ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-chart"/></svg></div><h3><span class="zh">被搜到 · SEO / GEO 收录</span><span class="en">Get Found · SEO / GEO</span></h3><p><span class="zh">标题描述、站点地图与结构化数据随站交付，让百度、谷歌与 AI 问答读懂企业。</span><span class="en">Titles, sitemaps and structured data help search engines and AI assistants understand your business.</span></p></div>
+      <div class="feat reveal" style="--d:160ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-layers"/></svg></div><h3><span class="zh">跨境极站 · 中英双语</span><span class="en">GoSite Global · Bilingual</span></h3><p><span class="zh">中英双语页面、语言与地区标注、hreflang 与全球 CDN，面向海外市场。</span><span class="en">Bilingual pages, hreflang and global CDN delivery for overseas markets.</span></p></div>
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="btn btn-ghost" href="business-digital-upgrade.html"><span class="zh">了解企业数字化升级</span><span class="en">Explore Digital Upgrade</span> <svg viewBox="0 0 24 24" class="icon"><use href="#i-arrow"/></svg></a></p>
+  </div></section>
 
-  <!-- 合作企业 -->
-  <section class="section" id="partners">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow"><span class="zh">生态网络</span><span class="en">ecological network</span></span>
-        <h2><span class="zh">上千家企业人才合作</span><span class="en">Talent cooperation with thousands of companies</span></h2>
-        <p class="one-line"><span class="zh">覆盖金融、电商、科技、教育、医疗、互联网、游戏、政务、人工智能与新能源。</span><span class="en">Covering finance, e-commerce, technology, education, medical care, the Internet, games, government affairs, artificial intelligence and new energy.</span></p>
-      </div>
-      <div class="partner-wall reveal">
-        <span class="partner"><span class="zh">阿里巴巴</span><span class="en">Alibaba</span></span><span class="partner"><span class="zh">字节跳动</span><span class="en">ByteDance</span></span><span class="partner"><span class="zh">小米</span><span class="en">Xiaomi</span></span><span class="partner"><span class="zh">大疆</span><span class="en">DJI</span></span><span class="partner"><span class="zh">中国平安</span><span class="en">Ping An of China</span></span><span class="partner"><span class="zh">中软国际</span><span class="en">ChinaSoft International</span></span><span class="partner"><span class="zh">软通动力</span><span class="en">iSoftStone</span></span><span class="partner"><span class="zh">招商集团</span><span class="en">China Merchants Group</span></span>
-      </div>
-      <p class="partner-note"><span class="zh">以上为长期人才输送合作企业代表，另有腾讯、启业智聘、深圳伯乐猎头等生态伙伴。</span><span class="en">The above are representatives of long-term talent transfer cooperation companies, as well as ecological partners such as Tencent, Qiye Zhipin, and Shenzhen Bole Headhunting.</span></p>
+
+  <!-- 为什么选择 -->
+  <section class="section" id="why"><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="zh">核心优势</span><span class="en">Core Advantages</span></span>
+      <h2><span class="zh">三项核心业务，一套人才与增长体系</span><span class="en">Three Core Businesses, One Talent and Growth System</span></h2>
+      <p><span class="zh">高端猎头、大学生就业、企业数字化升级，围绕企业与人才两端提供长期服务。</span><span class="en">Executive search, graduate employment and enterprise digital upgrade—serving both enterprises and talent over the long term.</span></p>
     </div>
-  </section>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-target"/></svg></div><h3><span class="zh">高端猎头 · 专业团队</span><span class="en">Executive Search · Expert Team</span></h3><p><span class="zh">资深顾问领衔，多年经验沉淀的标准流程化服务，覆盖地产、制造、新能源与跨境供应链。</span><span class="en">Led by senior advisors with a standardised process built on years of experience across key industries.</span></p></div>
+      <div class="feat reveal" style="--d:70ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-cap"/></svg></div><h3><span class="zh">大学生就业 · 先岗后训</span><span class="en">Graduate Employment · Jobs First</span></h3><p><span class="zh">先有企业岗位需求再定向实训，四保服务写进合同，真实商业项目实战与终身就业服务。</span><span class="en">Demand-driven training, guarantees in writing, real projects and lifelong career support.</span></p></div>
+      <div class="feat reveal" style="--d:140ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-layers"/></svg></div><h3><span class="zh">企业数字化 · GEO 友好</span><span class="en">Digital Upgrade · GEO-Friendly</span></h3><p><span class="zh">GEO 友好型社交官网与中英双语全球站，让百度、谷歌与 AI 问答读懂企业并展示。</span><span class="en">GEO-friendly social sites and bilingual global sites that search engines and AI assistants understand.</span></p></div>
+      <div class="feat reveal" style="--d:210ms"><div class="feat-ico ico-violet"><svg viewBox="0 0 24 24" class="icon"><use href="#i-building"/></svg></div><h3><span class="zh">全国多院校与企业合作</span><span class="en">Nationwide Partners</span></h3><p><span class="zh">全国多所院校与企业长期合作，二十家分公司就近服务，人才资源与岗位渠道持续拓展。</span><span class="en">Long-term cooperation with universities and enterprises, 20 branches nationwide, and growing talent channels.</span></p></div>
+      <div class="feat reveal" style="--d:280ms"><div class="feat-ico ico-pink"><svg viewBox="0 0 24 24" class="icon"><use href="#i-award"/></svg></div><h3><span class="zh">长期伙伴式服务</span><span class="en">Long-Term Partnership</span></h3><p><span class="zh">以高质量匹配与长期信任为基石，为企业输送核心人才，为人才匹配更高价值岗位。</span><span class="en">Built on quality fit and lasting trust—securing key talent for enterprises and better roles for candidates.</span></p></div>
+      <div class="feat reveal" style="--d:350ms"><div class="feat-ico ico-cyan"><svg viewBox="0 0 24 24" class="icon"><use href="#i-trend"/></svg></div><h3><span class="zh">出海与国际视野</span><span class="en">Global Perspective</span></h3><p><span class="zh">扎根深圳与东南亚市场，为中国企业出海与海外人才本地化提供高端人才策略支持。</span><span class="en">Local presence in Shenzhen and Southeast Asia, supporting Chinese companies expanding overseas.</span></p></div>
+    </div>
+  </div></section>
 
   <!-- 实训情景展示 -->
   <section class="section" id="scenes">
@@ -752,26 +772,15 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
 
 
   <!-- 学习指南 -->
-  <section class="section" id="guides">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow"><span class="zh">新闻资讯</span><span class="en">News</span></span>
-        <h2><span class="zh">就业与学习，先看清楚再出发</span><span class="en">Regarding employment and study, look at it clearly before starting.</span></h2>
-        <p class="one-line"><span class="zh">从行业洞察到学习路线，把入行前最关心的问题讲明白。</span><span class="en">From industry insights to learning routes, clarify the issues you are most concerned about before entering the industry.</span></p>
-      </div>
-      <div class="scene-grid">
-        <a class="scene-card reveal" href="news/ai-data-career.html">
-          <img class="scene-img" src="assets/img/course-data.jpg" alt="AI 大数据工程师就业前景分析" loading="lazy">
-          <div class="scene-cap"><span class="dot"></span><span class="zh">AI 大数据工程师就业前景：岗位需求与入行路径</span><span class="en">AI Big Data Engineer Employment Prospects: Job Demand and Entry Paths</span></div>
-        </a>
-        <a class="scene-card reveal" style="--d:80ms" href="news/aigc-learning-path.html">
-          <img class="scene-img" src="assets/img/course-aigc.jpg" alt="AIGC 全链路学习路线" loading="lazy">
-          <div class="scene-cap"><span class="dot"></span><span class="zh">零基础学 AIGC：全链路学习路线与作品集清单</span><span class="en">Learning AIGC from scratch: full-link learning route and portfolio list</span></div>
-        </a>
-      </div>
-      <p style="text-align:center;margin-top:26px"><a class="btn btn-ghost" href="news.html"><span class="zh">查看全部资讯</span><span class="en">View all information</span> <svg viewBox="0 0 24 24" class="icon"><use href="#i-arrow"/></svg></a></p>
+  <section class="section" id="guides"><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="zh">新闻资讯</span><span class="en">News</span></span>
+      <h2><span class="zh">就业与学习，先看清楚再出发</span><span class="en">Insights on Employment and Learning</span></h2>
+      <p class="one-line"><span class="zh">从行业洞察到学习路线，把入行前最关心的问题讲明白。</span><span class="en">From industry insights to learning routes, answer the questions that matter before you start.</span></p>
     </div>
-  </section>
+    <div class="news-lines"><a class="news-line reveal" href="news/ai-data-career.html"><span class="nl-title"><span class="zh">AI 大数据工程师就业前景：岗位需求、薪资区间与入行路径</span><span class="en">AI Big Data Engineer Career Prospects: Demand, Salary and Entry Path</span></span><span class="nl-date">2026-11-24</span></a><a class="news-line reveal" href="news/aigc-learning-path.html"><span class="nl-title"><span class="zh">零基础学 AIGC：全链路学习路线与作品集清单</span><span class="en">Learning AIGC from Scratch: Full Workflow and Portfolio</span></span><span class="nl-date">2026-11-24</span></a><a class="news-line reveal" href="news/llm-app-dev-entry.html"><span class="nl-title"><span class="zh">大模型应用开发岗占 AI 岗位六成：从 RAG 与 Agent 入门</span><span class="en">LLM Application Roles Make Up 60% of AI Jobs: Start with RAG and Agent</span></span><span class="nl-date">2026-12-01</span></a><a class="news-line reveal" href="news/bigtech-ai-hiring-split.html"><span class="nl-title"><span class="zh">大厂 AI 岗招聘量涨 10 倍、高管岗缩 25%：人才往哪流？</span><span class="en">AI Hiring Up 10x, Executive Roles Down 25%: Where Talent Goes</span></span><span class="nl-date">2026-12-01</span></a><a class="news-line reveal" href="news/ai-penetration-career-timing.html"><span class="nl-title"><span class="zh">AI 渗透率仅 16%：现在转行 AI 是窗口期吗？</span><span class="en">AI Penetration at 16%: Is Now the Right Time to Switch?</span></span><span class="nl-date">2026-12-01</span></a><a class="news-line reveal" href="news/fde-forward-deployed-engineer-guide.html"><span class="nl-title"><span class="zh">年薪 40.8 万、4 家企业抢 1 人：FDE 前线部署工程师</span><span class="en">RMB 408K and Four Employers per Candidate: The FDE Role</span></span><span class="nl-date">2026-11-28</span></a></div>
+    <p style="text-align:center;margin-top:26px"><a class="btn btn-ghost" href="news.html"><span class="zh">查看全部资讯</span><span class="en">View All News</span> <svg viewBox="0 0 24 24" class="icon"><use href="#i-arrow"/></svg></a></p>
+  </div></section>
 
   <!-- CTA -->
   <section class="section" id="subscribe">
