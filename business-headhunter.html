@@ -478,9 +478,11 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
   .leader-avatar{width:96px;height:96px;border-radius:22px;object-fit:cover;margin:0 auto 18px;display:block;
     border:1px solid rgba(255,255,255,.18);box-shadow:0 16px 36px -18px rgba(124,58,237,.6)}
   .leader-name{font-size:21px;font-weight:700;letter-spacing:1px;margin:0 0 6px;color:var(--text)}
-  .leader-role{display:inline-block;font-size:12.5px;letter-spacing:.8px;color:#E9D5FF;
-    padding:4px 14px;border-radius:var(--pill);border:1px solid rgba(124,58,237,.45);
-    background:rgba(124,58,237,.16);margin-bottom:18px}
+  .leader-role{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.8px;
+    color:#FFFFFF;padding:6px 16px;border-radius:var(--pill);
+    border:1px solid rgba(196,181,253,.7);
+    background:linear-gradient(120deg,rgba(124,58,237,.72),rgba(236,72,153,.62));
+    box-shadow:0 8px 22px -12px rgba(124,58,237,.9);margin-bottom:18px}
   .leader-bio{text-align:left;text-indent:2em;color:var(--muted);font-size:14px;line-height:1.85;margin:0 0 20px}
   .leader-qr{display:flex;align-items:center;justify-content:center;gap:16px;
     padding-top:20px;border-top:1px solid var(--border)}
@@ -544,16 +546,17 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
     <g id="i-book" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></g>
   </defs>
 </svg>
-<header class="site-nav"><div class="nav-inner"><a class="brand" href="index.html" aria-label="才猎天下 首页"><img src="assets/img/logo-dark.png" alt="才猎天下 LOGO" id="brandLogo"></a><nav class="nav-links" id="navLinks" aria-label="主导航">
+<header class="site-nav"><div class="nav-inner"><a class="brand" href="index.html" aria-label="才猎天下 首页"><img src="assets/img/logo-dark.png" alt="才猎天下 LOGO" id="brandLogo"></a>    <nav class="nav-links" id="navLinks" aria-label="主导航">
       <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
-      <div class="nav-dropdown"><a href="index.html#courses" class="nav-drop-btn"><span class="zh">核心业务</span><span class="en">Core Business</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
-      <div class="nav-drop-menu">
-        <a href="business-headhunter.html"><span class="zh">高端猎头</span><span class="en">Executive Search</span></a>
-        <a href="business-graduate-employment.html"><span class="zh">大学生就业</span><span class="en">Graduate Employment</span></a>
-        <a href="business-digital-upgrade.html"><span class="zh">企业数字化升级</span><span class="en">Digital Upgrade</span></a>
-      </div></div>
+      <a href="business-headhunter.html" class="active"><span class="zh">高端猎头</span><span class="en">Executive Search</span></a>
+      <a href="business-graduate-employment.html"><span class="zh">大学生就业</span><span class="en">Graduate Employment</span></a>
+      <a href="business-digital-upgrade.html"><span class="zh">企业数字化</span><span class="en">Digital Upgrade</span></a>
       <a href="news.html"><span class="zh">新闻资讯</span><span class="en">News</span></a>
-      <a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a>
+      <div class="nav-dropdown"><a href="about.html#leaders" class="nav-drop-btn"><span class="zh">联系我们</span><span class="en">Contact Us</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop-menu">
+        <a href="mp/"><span class="zh">Falcon Lee · 李俊伟名片</span><span class="en">Falcon Lee · e-Card</span></a>
+        <a href="mp/danny/"><span class="zh">Danny Poon · 马来西亚名片</span><span class="en">Danny Poon · e-Card</span></a>
+      </div></div>
       <button class="lang-btn" id="langBtn" aria-label="Switch language"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.6 3 15 0 18M12 3c-3 3.6-3 15 0 18"/></svg><span class="lang-label">EN</span></button>
     </nav><div class="nav-actions"><button class="theme-btn" id="themeBtn" aria-label="切换亮暗主题"><svg viewBox="0 0 24 24" class="icon icon-sun"><use href="#i-sun"/></svg><svg viewBox="0 0 24 24" class="icon icon-moon"><use href="#i-moon"/></svg></button><a class="btn btn-primary one-line" href="#subscribe" style="min-height:40px;padding:0 18px;font-size:14px"><span class="zh">免费试学</span><span class="en">Free Trial</span></a><button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><svg viewBox="0 0 24 24" class="icon icon-menu"><use href="#i-menu"/></svg><svg viewBox="0 0 24 24" class="icon icon-x"><use href="#i-x"/></svg></button></div></div></header>
 <main>
