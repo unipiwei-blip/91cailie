@@ -395,6 +395,33 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
   .nav-actions .btn{display:none}
 }
 /*CORE_CSS_END*/
+
+  /* ===== 中英切换 + 核心业务下拉 ===== */
+  html[data-lang="en"] .zh{display:none !important}
+  html[data-lang="zh"] .en{display:none !important}
+  .nav-dropdown{position:relative}
+  .nav-drop-btn{display:flex;align-items:center;gap:5px;cursor:pointer}
+  .nav-drop-btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;transition:transform .2s}
+  .nav-dropdown.open .nav-drop-btn svg{transform:rotate(180deg)}
+  .nav-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:210px;
+    background:color-mix(in srgb,var(--bg) 94%,transparent);border:1px solid var(--border);
+    border-radius:14px;padding:8px;box-shadow:var(--shadow-3);backdrop-filter:blur(18px);
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:.22s;z-index:80}
+  .nav-dropdown.open .nav-drop-menu{opacity:1;visibility:visible;transform:none}
+  .nav-drop-menu a{display:block;padding:11px 13px;border-radius:9px;font-size:14px;
+    color:var(--muted);text-decoration:none;white-space:nowrap;transition:.18s}
+  .nav-drop-menu a:hover{color:var(--text);background:var(--surface-hover)}
+  .lang-btn{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:var(--pill);
+    border:1px solid var(--border);background:var(--surface);color:var(--muted);
+    font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.18s}
+  .lang-btn:hover{color:var(--text);border-color:rgba(6,182,212,.5)}
+  .lang-btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8}
+  @media(max-width:760px){
+    .nav-dropdown{width:100%}
+    .nav-drop-menu{position:static;opacity:1;visibility:visible;transform:none;
+      box-shadow:none;background:transparent;border:0;padding:0 0 0 10px;display:none;min-width:0}
+    .nav-dropdown.open .nav-drop-menu{display:block}
+  }
 </style>
 </head>
 <body>
@@ -444,12 +471,17 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
       <img src="assets/img/logo-dark.png" alt="才猎天下 LOGO" id="brandLogo">
     </a>
     <nav class="nav-links" id="navLinks" aria-label="主导航">
-      <a href="index.html" class="active">首页</a>
-      <a href="course-data.html">AI大数据工程师</a>
-      <a href="course-aigc.html">AIGC全链路</a>
-      <a href="course-llm.html">AI大模型开发</a>
-      <a href="course-comic.html">AI漫剧大师班</a>
-      <a href="about.html">关于我们</a>
+      <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
+      <div class="nav-dropdown"><a href="index.html#courses" class="nav-drop-btn"><span class="zh">核心业务</span><span class="en">Core Business</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop-menu">
+        <a href="course-data.html"><span class="zh">AI大数据工程师</span><span class="en">AI Big Data Engineer</span></a>
+        <a href="course-aigc.html"><span class="zh">AIGC全链路</span><span class="en">AIGC Full Workflow</span></a>
+        <a href="course-llm.html"><span class="zh">AI大模型开发</span><span class="en">AI LLM Development</span></a>
+        <a href="course-comic.html"><span class="zh">AI漫剧大师班</span><span class="en">AI Comic Masterclass</span></a>
+      </div></div>
+      <a href="news.html"><span class="zh">新闻资讯</span><span class="en">News</span></a>
+      <a href="about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a>
+      <button class="lang-btn" id="langBtn" aria-label="Switch language"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.6 3 15 0 18M12 3c-3 3.6-3 15 0 18"/></svg><span class="lang-label">EN</span></button>
     </nav>
     <div class="nav-actions">
       <button class="theme-btn" id="themeBtn" aria-label="切换亮暗主题">
@@ -558,6 +590,34 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
     bg.setAttribute("aria-expanded",open?"true":"false");
   });}
 })();
+</script>
+<script>
+
+(function(){
+  var root=document.documentElement;
+  /* 语言切换：中文默认，记忆偏好 */
+  var lang=null;try{lang=localStorage.getItem("cltx-lang")}catch(e){}
+  if(lang!=="zh"&&lang!=="en")lang="zh";
+  root.setAttribute("data-lang",lang);
+  function syncLangBtn(){
+    var b=document.getElementById("langBtn");
+    if(b){var t=b.querySelector(".lang-label");if(t)t.textContent=(lang==="zh"?"EN":"中文")}
+  }
+  syncLangBtn();
+  var lb=document.getElementById("langBtn");
+  if(lb){lb.addEventListener("click",function(){
+    lang=(lang==="zh"?"en":"zh");root.setAttribute("data-lang",lang);
+    try{localStorage.setItem("cltx-lang",lang)}catch(e){}syncLangBtn();
+  })}
+  /* 核心业务下拉：点击展开/收起 */
+  var dd=document.querySelector(".nav-dropdown"),db=document.querySelector(".nav-drop-btn");
+  if(dd&&db){db.addEventListener("click",function(e){
+    e.preventDefault();e.stopPropagation();dd.classList.toggle("open");
+  });document.addEventListener("click",function(e){
+    if(!dd.contains(e.target))dd.classList.remove("open");
+  })}
+})();
+
 </script>
 </body>
 </html>

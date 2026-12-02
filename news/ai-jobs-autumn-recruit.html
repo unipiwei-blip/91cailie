@@ -454,6 +454,33 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
     .post-nav a{flex:1 1 100%}
   }
 
+
+  /* ===== 中英切换 + 核心业务下拉 ===== */
+  html[data-lang="en"] .zh{display:none !important}
+  html[data-lang="zh"] .en{display:none !important}
+  .nav-dropdown{position:relative}
+  .nav-drop-btn{display:flex;align-items:center;gap:5px;cursor:pointer}
+  .nav-drop-btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;transition:transform .2s}
+  .nav-dropdown.open .nav-drop-btn svg{transform:rotate(180deg)}
+  .nav-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:210px;
+    background:color-mix(in srgb,var(--bg) 94%,transparent);border:1px solid var(--border);
+    border-radius:14px;padding:8px;box-shadow:var(--shadow-3);backdrop-filter:blur(18px);
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:.22s;z-index:80}
+  .nav-dropdown.open .nav-drop-menu{opacity:1;visibility:visible;transform:none}
+  .nav-drop-menu a{display:block;padding:11px 13px;border-radius:9px;font-size:14px;
+    color:var(--muted);text-decoration:none;white-space:nowrap;transition:.18s}
+  .nav-drop-menu a:hover{color:var(--text);background:var(--surface-hover)}
+  .lang-btn{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:var(--pill);
+    border:1px solid var(--border);background:var(--surface);color:var(--muted);
+    font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.18s}
+  .lang-btn:hover{color:var(--text);border-color:rgba(6,182,212,.5)}
+  .lang-btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8}
+  @media(max-width:760px){
+    .nav-dropdown{width:100%}
+    .nav-drop-menu{position:static;opacity:1;visibility:visible;transform:none;
+      box-shadow:none;background:transparent;border:0;padding:0 0 0 10px;display:none;min-width:0}
+    .nav-dropdown.open .nav-drop-menu{display:block}
+  }
 </style>
 </head>
 <body>
@@ -504,13 +531,17 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
       <img src="../assets/img/logo-dark.png" alt="才猎天下 LOGO" id="brandLogo">
     </a>
     <nav class="nav-links" id="navLinks" aria-label="主导航">
-      <a href="../index.html" class="active">首页</a>
-      <a href="../course-data.html">AI大数据工程师</a>
-      <a href="../course-aigc.html">AIGC全链路</a>
-      <a href="../course-llm.html">AI大模型开发</a>
-      <a href="../course-comic.html">AI漫剧大师班</a>
-      <a href="../news.html">新闻资讯</a>
-      <a href="../about.html">关于我们</a>
+      <a href="../index.html"><span class="zh">首页</span><span class="en">Home</span></a>
+      <div class="nav-dropdown"><a href="../index.html#courses" class="nav-drop-btn"><span class="zh">核心业务</span><span class="en">Core Business</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop-menu">
+        <a href="../course-data.html"><span class="zh">AI大数据工程师</span><span class="en">AI Big Data Engineer</span></a>
+        <a href="../course-aigc.html"><span class="zh">AIGC全链路</span><span class="en">AIGC Full Workflow</span></a>
+        <a href="../course-llm.html"><span class="zh">AI大模型开发</span><span class="en">AI LLM Development</span></a>
+        <a href="../course-comic.html"><span class="zh">AI漫剧大师班</span><span class="en">AI Comic Masterclass</span></a>
+      </div></div>
+      <a href="../news.html"><span class="zh">新闻资讯</span><span class="en">News</span></a>
+      <a href="../about.html"><span class="zh">关于我们</span><span class="en">About Us</span></a>
+      <button class="lang-btn" id="langBtn" aria-label="Switch language"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.6 3 15 0 18M12 3c-3 3.6-3 15 0 18"/></svg><span class="lang-label">EN</span></button>
     </nav>
     <div class="nav-actions">
       <button class="theme-btn" id="themeBtn" aria-label="切换亮暗主题">
@@ -531,13 +562,13 @@ footer{border-top:1px solid var(--border);padding:64px 0 32px;background:color-m
   <div class="hero-orbs" aria-hidden="true"><i class="orb orb-1"></i><i class="orb orb-2"></i><i class="orb orb-3"></i></div>
   <div class="wrap">
     <div class="crumb"><a href="../index.html">首页</a> / <a href="../news.html">新闻资讯</a> / 行业洞察</div>
-    <h1>AI类岗位持续扩容：秋招释放了哪些新职业信号？</h1>
-    <div class="meta"><span>2026-11-24</span><i></i><span>行业洞察</span></div>
+    <h1><span class="zh">AI类岗位持续扩容：秋招释放了哪些新职业信号？</span><span class="en">AI Roles Keep Expanding: New Career Signals from Autumn Recruitment</span></h1>
+    <div class="meta"><span>2026-11-24</span><i></i><span class="zh">行业洞察</span><span class="en">Industry Insights</span></div>
   </div>
 </section>
 <section class="post"><div class="wrap"><article class="post-card"><div class="art-body">
 
-<p class="lead">近期，关于AI类岗位扩容、技能人才需求走高的讨论持续升温。秋招一线释放出的信号很明确：岗位增量正在从单一算法研发，向应用开发、数据工程、智能体开发、提示词工程以及各类“AI+业务”角色扩散。</p>
+<p class="lead"><span class="zh">近期，关于AI类岗位扩容、技能人才需求走高的讨论持续升温。秋招一线释放出的信号很明确：岗位增量正在从单一算法研发，向应用开发、数据工程、智能体开发、提示词工程以及各类“AI+业务”角色扩散。</span><span class="en">Autumn hiring reveals which AI roles are growing and what new career signals are emerging for job seekers.</span></p>
 <h2>招聘变化：从“招算法”到“招落地”</h2>
 <p>过去几年，AI招聘的焦点集中在算法工程师、研究员等研发岗位。随着大模型进入具体业务场景，企业开始把岗位拆得更细：既需要模型训练与微调，也需要数据治理、应用开发、产品评估、提示词设计和交付实施。招聘需求的重心，正在从“会不会做模型”转向“能不能把模型用在业务里”。</p>
 <p>公开报道与招聘平台披露的数据也指向同一趋势：AI相关职位数量保持增长，技术岗位需供比明显高于一般岗位，机器人、智能驾驶、具身智能等方向的人才争夺尤其明显。岗位扩容并不只发生在互联网行业，广告传媒、教育、医疗、制造等领域也在增加AI相关职位。</p>
@@ -632,6 +663,34 @@ var bg=d.getElementById("burger"),nl=d.getElementById("navLinks");if(bg&&nl){bg.
 var o=nl.classList.toggle("open");bg.setAttribute("aria-expanded",o?"true":"false")})}
 var navEl=d.querySelector(".site-nav");if(navEl){window.addEventListener("scroll",function(){navEl.classList.toggle("scrolled",window.scrollY>20)})}
 })();
+</script>
+<script>
+
+(function(){
+  var root=document.documentElement;
+  /* 语言切换：中文默认，记忆偏好 */
+  var lang=null;try{lang=localStorage.getItem("cltx-lang")}catch(e){}
+  if(lang!=="zh"&&lang!=="en")lang="zh";
+  root.setAttribute("data-lang",lang);
+  function syncLangBtn(){
+    var b=document.getElementById("langBtn");
+    if(b){var t=b.querySelector(".lang-label");if(t)t.textContent=(lang==="zh"?"EN":"中文")}
+  }
+  syncLangBtn();
+  var lb=document.getElementById("langBtn");
+  if(lb){lb.addEventListener("click",function(){
+    lang=(lang==="zh"?"en":"zh");root.setAttribute("data-lang",lang);
+    try{localStorage.setItem("cltx-lang",lang)}catch(e){}syncLangBtn();
+  })}
+  /* 核心业务下拉：点击展开/收起 */
+  var dd=document.querySelector(".nav-dropdown"),db=document.querySelector(".nav-drop-btn");
+  if(dd&&db){db.addEventListener("click",function(e){
+    e.preventDefault();e.stopPropagation();dd.classList.toggle("open");
+  });document.addEventListener("click",function(e){
+    if(!dd.contains(e.target))dd.classList.remove("open");
+  })}
+})();
+
 </script>
 </body>
 </html>
