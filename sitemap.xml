@@ -954,4 +954,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.91cailie.com/en/news/ai-comic-compliance-2026.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/ai-comic-compliance-2026.html"/>
   </url>
+  <url>
+    <loc>https://www.91cailie.com/news/llm-rag-acceptance.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/llm-rag-acceptance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.91cailie.com/en/news/llm-rag-acceptance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/llm-rag-acceptance.html"/>
+  </url>
+  <url>
+    <loc>https://www.91cailie.com/en/news/llm-rag-acceptance.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/llm-rag-acceptance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.91cailie.com/en/news/llm-rag-acceptance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/llm-rag-acceptance.html"/>
+  </url>
+  <url>
+    <loc>https://www.91cailie.com/news/ai-data-sql-interview.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/ai-data-sql-interview.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.91cailie.com/en/news/ai-data-sql-interview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/ai-data-sql-interview.html"/>
+  </url>
+  <url>
+    <loc>https://www.91cailie.com/en/news/ai-data-sql-interview.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/ai-data-sql-interview.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.91cailie.com/en/news/ai-data-sql-interview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/ai-data-sql-interview.html"/>
+  </url>
 </urlset>
