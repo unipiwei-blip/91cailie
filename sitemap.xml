@@ -1006,4 +1006,20 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/ai-data-compliance-project.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/ai-data-compliance-project.html"/>
   </url>
+  <url>
+    <loc>https://www.91cailie.com/news/llm-fine-tuning-decision.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/llm-fine-tuning-decision.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/llm-fine-tuning-decision.html"/>
+  </url>
+  <url>
+    <loc>https://www.91cailie.com/news/ai-comic-character-consistency.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.91cailie.com/news/ai-comic-character-consistency.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.91cailie.com/news/ai-comic-character-consistency.html"/>
+  </url>
 </urlset>
