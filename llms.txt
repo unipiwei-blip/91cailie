@@ -126,6 +126,9 @@ CaiLie TianXia was founded in Shenzhen in 2008 and operates three core businesse
 - [/en/news/ai-new-occupation-2026.html](https://www.91cailie.com/en/news/ai-new-occupation-2026.html) — According to CCTV, the Ministry of Human Resources and Social Security has released a to...
 - [/en/news/ai-comic-compliance-2026.html](https://www.91cailie.com/en/news/ai-comic-compliance-2026.html) — According to public reports, AI comics have problems such as image infringement, content...
 
+- [/news/ai-comic-storyboard-script.html](https://www.91cailie.com/news/ai-comic-storyboard-script.html) — 才猎天下梳理AI漫剧大师班分镜脚本的六字段清单与合规底线，说明镜头表达如何成为可交付能力。
+- [/news/ai-data-source-split.html](https://www.91cailie.com/news/ai-data-source-split.html) — 才猎天下讲解AI大数据实训中训练集、验证集、测试集的职责与划分方法，强调可复核的评估记录。
+
 ## Official channels
 
 - Website: https://www.91cailie.com/
